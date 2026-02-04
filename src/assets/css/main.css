@@ -1,0 +1,176 @@
+body {
+	background-color: var(--background);
+	color: var(--text-primary);
+	max-width: 1440px;
+	margin: 0 auto;
+	font-size : 32px;
+	font-weight : 400;
+}
+
+button, input {
+	border: none;
+	cursor:pointer;
+	border-radius: 24px;
+	background-color: var(--bg-button);
+	color: var(--text-primary)
+}
+a {
+	text-decoration : none;
+}
+h1,h2,h3,h4,h5,h6,p {
+	margin: 0;
+font-weight : 400;
+}
+.blue {
+	font-size : 32px;
+	width: 340px;
+	height : 80px;
+	border-radius: 24px;
+	background-color: #0E3DDA;
+	color: var(--text-primary);
+}
+.theme {
+	font-size : 32px;
+	border-radius: 40px;
+	width: 80px;
+	height : 80px;
+	text-align : center;
+	align-items: center;
+	color: var(--text-project);
+	background-color: var(--bg-project);
+}
+input {
+	opacity: .5;
+}
+input:focus {
+	opacity: 1;
+}
+.projects {
+	gap: 57px;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.project {
+	position : relative;
+	padding: 25px 20px 15px 25px;
+	border-radius: 35px;
+	width: 375px;
+	height : 250px;
+	background-color: var(--bg-project);
+	color: var(--text-project);
+	box-shadow: 0 5px 15px var(--bg-project);
+}
+.project a {
+	color: #000;
+}
+.project-burger {
+	padding: 0;
+	width: 6px;
+	height : 6px;
+	border-radius: 3px;
+	background-color: #000;
+	position : relative;
+	cursor : pointer;
+}
+.opened .project-popUp_block {
+	display: flex;
+}
+.project-burger::after {
+	left: 0;
+	width: 6px;
+	height : 6px;
+	border-radius: 3px;
+	background-color: #000;
+	content: "";
+	position : absolute;
+	top: 9px;
+}
+.project-burger::before {
+	left: 0;
+	width: 6px;
+	height : 6px;
+	border-radius: 3px;
+	background-color: #000;
+	content: "";
+	position : absolute;
+	bottom: 9px;
+}
+.project-popUp_block {
+	display: none;
+	align-items: flex-start;
+	flex-direction: column;
+	position : absolute;
+	right: 8px;
+	top: -3px;
+	background-color: #fff;
+	border-radius: 5px;
+	padding: 10px;
+	gap : 5px;
+}
+.project-popUp {
+	font-size : 16px;
+	background-color: transparent;
+	padding: 0;
+}
+.project-mini_text {
+	font-size : 16px;
+}
+.completed, .completed>button {
+	color: limegreen;
+}
+.progress {
+	background-color: #fff;
+	position : relative;
+	border-radius: 10px;
+	height : 20px;
+}
+.progress > span {
+	position : absolute;
+	top: 0;
+	left: 0;
+	height : 20px;
+	background-color: #0E3DDA;
+	border-radius: 10px;
+}
+
+.project-edit {
+	padding: 55px;
+	background-color: var(--bg-project);
+	border-radius: 35px;
+}
+.project-edit_info {
+	background-color: var(--bg-button);
+	padding: 35px;
+	margin: 28px 0;
+	border-radius: 24px;
+	font-size : 32px;
+}
+.project-edit_todo {
+	border-radius: 24px;
+	margin-top: 30px;
+	padding: 35px;
+	background-color: var(--bg-button);
+}
+.project-edit_todo input,.todo {
+	background-color: var(--text-project);
+	border-radius: 24px;
+}
+.todo {
+	padding: 30px;
+	position : relative;
+	color: #fff
+}
+.todo-del {
+	font-size : 24px;
+	color: red;
+	background-color: transparent;
+	padding: 0;
+	position: absolute;
+	bottom: 20px;
+	right: 20px;
+}
+
+@keyframes pulse {
+	0%, 100% {opacity: 1;}
+	50% {opacity: 0.5;}
+}

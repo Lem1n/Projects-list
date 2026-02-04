@@ -1,0 +1,15 @@
+
+[data-theme ='D'] {
+	--background: #000;
+	--text-primary: #fff;
+	--bg-project: #C0C0C0;
+	--text-project: #000;
+	--bg-button: #414141;
+}
+[data-theme ='L'] {
+	--background: #fff;
+	--text-primary: #000;
+	--bg-project: #a8a6a6;
+	--text-project: #000;
+	--bg-button: #C0C0C0;
+}
